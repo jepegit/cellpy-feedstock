@@ -10,7 +10,7 @@ source:
   sha256: 8256c2a1122bf24e8a545e0f420acfeee5b9a86e4294af5e32fc1b45113f9fd3
 
 build:
-  number: 0
+  number: 1
   # cellpy requires-python >=3.13
   skip: true  # [py<313]
   entry_points:
@@ -26,8 +26,8 @@ requirements:
     - uv-dynamic-versioning >=0.7.0
   run:
     - python
-    # PyPI [project.dependencies] (conda names) — cellpy 2.1.3
-    - cellpycore ==0.2.4
+    # PyPI [project.dependencies] (conda names) — cellpy 2.2.3
+    - cellpycore ==0.2.8
     - charset-normalizer
     - cookiecutter
     - dateparser
