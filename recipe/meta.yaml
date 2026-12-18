@@ -1,5 +1,5 @@
 {% set name = "cellpy" %}
-{% set version = "2.2.3" %}
+{% set version = "2.3.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 8256c2a1122bf24e8a545e0f420acfeee5b9a86e4294af5e32fc1b45113f9fd3
+  sha256: ccb52cdb3f6ab3635951ab41de6b6a7178ea60175300767b9c52984393a127fd
 
 build:
-  number: 1
+  number: 0
   # cellpy requires-python >=3.13
   skip: true  # [py<313]
   entry_points:
