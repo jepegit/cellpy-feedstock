@@ -26,8 +26,8 @@ requirements:
     - uv-dynamic-versioning >=0.7.0
   run:
     - python
-    # PyPI [project.dependencies] (conda names) — cellpy 2.2.3
-    - cellpycore ==0.2.8
+    # PyPI [project.dependencies] (conda names) — cellpy 2.3.0
+    - cellpycore ==0.2.9
     - charset-normalizer
     - cookiecutter
     - dateparser
@@ -75,7 +75,11 @@ test:
   imports:
     - cellpy
     - cellpycore
+  requires:
+    - pip
   commands:
+    # Fails if a run pin (e.g. cellpycore) does not match the PyPI metadata.
+    - pip check
     - cellpy --help
     - cellpy info --version
 
